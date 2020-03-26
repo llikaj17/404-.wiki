@@ -1,1 +1,45 @@
-every week
+Week 3 (March 26, 2020)
+
+* Directed the meeting and wrote the meeting report.
+* Searched and decided for the characteristics of the users of the system. (with Belinda)
+* Finished setting up github accounts, became familiar with the system, opened the project repository, updated the wiki pages and the meeting reports folder.
+* All together wrote the README.md for the project description.
+
+
+Team:
+* Arlinda searched for information regarding good restaurant systems,
+which are their success factors and how we can implement them
+* Belinda searched and decided for the characteristics of the users of the system. (with Lisbora)
+* Saimir checked about existing systems and found their weaknesses. 
+* Xhesjana made a summary of the business, collected information about
+their staff, suppliers and menus.
+* Elton became part of the group at the end of week 3.
+
+Week 2 (March 19, 2020)
+
+* Directed the meeting and wrote the meeting report.
+* Chose an idea based on what was proposed the previous week.
+* Searched about technologies to be used for the frontend and decided for css/html/javascript/bootstrap. (with Arlinda)
+* Chose an actual restaurant to apply our system. (located in Durres)
+
+Team:
+* Arlinda searched about frontend technologies and decided for css/html/javascript/bootstrap (with Lisbora)
+* Belinda, Saimir and Xhesjana searched about backend technologies and decided for php.
+
+Week 1 (March 10, 2020)
+
+* Directed the meeting and wrote the meeting report.
+* Had our first group meeting.
+* Decided regarding the communication rules.
+* Group name : 404!
+* Everyone suggested an idea regarding the project.
+* I proposed an online forum for Epoka University, or an Online Restaurant System.
+* I was chosen as team leader. Everyone was assigned to a specific role.
+* Decided on the objectives of the project.
+* Decided for the tasks of the upcoming week.
+
+Team:
+* Arlinda proposed an Online Bus Timetable System for Tirana.
+* Belinda proposed an Accounting Software.
+* Saimir proposed a similar Quora/Reddit social software.
+* Xhesjana proposed a Meme social software and a Pharmacy Online Management System.
