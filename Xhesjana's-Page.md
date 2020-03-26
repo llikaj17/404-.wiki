@@ -1,1 +1,3 @@
-Every week
+week 3 (march 26) -> kam marre nje studim te detajuar per biznesin ekzistent (meet with our client at first ). u familjarizuam me githubet dhe rame dakort per dizajnin qe do kete sistemi dhe punet e ndara te cdo personazhi te projektit 
+week 2 (march 19) -> vendosem restorantin,  back end ne php, kurse front end -> css html js bootstrap. for all data processing we will use xamp. secili nga ne zgjodhi nje nga keto komanda. une studiova me shume per back end per tja shfaqur grupit.
+week 1 --> filluam me idete (une dhashe idene e nje sistemi online per farmacite dhe nje sistemi per enjoyment of public by reading memes) 
