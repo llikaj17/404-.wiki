@@ -1,0 +1,1 @@
+I searched about frontend technologies and decided for css/html/javascript/bootstrap (with Lisbora)
