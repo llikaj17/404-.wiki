@@ -1,8 +1,10 @@
-Week 3 (March 26, 2020)
-I searched for information regarding good restaurant systems, which are their success factors and how we can implement them
+**Week 3 (March 26, 2020)**
+I searched for information regarding good restaurant systems, which are their success factors and how we can implement them.
 
-Week 2 (March 19, 2020)
+
+**Week 2 (March 19, 2020)**
 I searched about frontend technologies and decided for css/html/javascript/bootstrap (with Lisbora)
 
-Week 1(March 10, 2020)
+
+**Week 1(March 10, 2020)**
 I proposed an Online Bus Timetable System for Tirana. The idea was to create this system where we could see the exact timetable of each bus and their possible delays.
