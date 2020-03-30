@@ -1,3 +1,27 @@
-week 3 (march 26) -> kam marre nje studim te detajuar per biznesin ekzistent (meet with our client at first ). u familjarizuam me githubet dhe rame dakort per dizajnin qe do kete sistemi dhe punet e ndara te cdo personazhi te projektit 
-week 2 (march 19) -> vendosem restorantin,  back end ne php, kurse front end -> css html js bootstrap. for all data processing we will use xamp. secili nga ne zgjodhi nje nga keto komanda. une studiova me shume per back end per tja shfaqur grupit.
-week 1 --> filluam me idete (une dhashe idene e nje sistemi online per farmacite dhe nje sistemi per enjoyment of public by reading memes) 
+Week 3 (March 26, 2020)
+
+* I made a summary of the business, collected information about their staff, suppliers and menus.
+* Finished setting up github accounts, became familiar with the system and joined to the project repository.
+* All together wrote the README.md for the project description.
+
+
+Week 2 (March 19, 2020)
+
+* We together chose an idea based on what was proposed the previous week.
+* Searched about technologies to be used for the backend, and decided for php. (with Saimir)
+* Proposed an actual restaurant to apply our system, which is my aunt's restaurant and since they don't apply any online system, the objectives of our project will be really accomplished. (located in Durres)
+
+
+Week 1 (March 10, 2020)
+
+* Had our first group meeting.
+* Decided regarding the communication rules.
+* Group name : 404!
+* Everyone suggested an idea regarding the project.
+I proposed a Meme application, a social software for users that are fond of
+memes and a Management system for a pharmacy, a total management system
+for inventory and cashier for the pharmacies.
+* My role is to be the Optimist, Pessimist, Analyst: advocate, challenge, analyze
+ideas and any further duties.
+* We collaborated in deciding on the objectives of the project.
+* We decided to search for the given ideas. 
