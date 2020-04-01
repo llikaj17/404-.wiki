@@ -1,5 +1,21 @@
-Every week
+week 3-26.3.2020
 
-week 2- research about what platforms to use
-data processing-xampp march 19
-week 3- we got familiar with github. we agreed upon the design of the project, and we talked about specific jobs and tasks everyone in the group will have
+The group got familiar with Github. 
+We agreed upon the design of the project, and we talked about specific jobs and tasks everyone in the group will have.
+We updated the wiki pages and the the meetings report folder.
+Research about the use of credit cards in the business.
+
+week 2-19.2020
+
+Chose one of the ideas discussed last week.
+Research about what platforms to use.
+Chose the actual business to implement our system.
+
+week 1- 10.3.2020
+
+We decided upon the group name : 404!
+We suggested an idea regarding the project.
+Everyone of us was given a specific role.
+Decided upon the objectives of the project.
+
+
