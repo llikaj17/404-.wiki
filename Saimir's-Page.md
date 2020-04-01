@@ -9,12 +9,14 @@ week 2-19.2020
 
 Chose one of the ideas discussed last week.
 Research about what platforms to use.
+Searched about backend technologies and decided for php.
 Chose the actual business to implement our system.
 
 week 1- 10.3.2020
 
 We decided upon the group name : 404!
 We suggested an idea regarding the project.
+I  proposed a similar Quora/Reddit social software.
 Everyone of us was given a specific role.
 Decided upon the objectives of the project.
 
