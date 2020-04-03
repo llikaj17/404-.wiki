@@ -1,3 +1,5 @@
+Week 4(April 3,2020)
+Discussed about db
 Week 3 (March 26, 2020)
 
 Searched, decided and wrote the characteristics of the users of the online restaurant system. (with Lisbora)
