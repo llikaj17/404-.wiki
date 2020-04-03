@@ -1,1 +1,29 @@
 Welcome to the 404! wiki!
+
+Week 3
+
+Determined all characteristics of the users of the system.
+
+Revised a detailed description of the business.
+
+Finished setting up GitHub accounts and the project.
+
+Week 2
+
+Decided for the actual idea of the project - Online Restaurant System.
+
+Had the first communication with the client.
+
+Researched on backend and frontend technologies to be used and decided for php and css/html/bootstrap.
+
+Week 1
+
+We held our first group meeting via WhatsApp video-call.
+
+Decided for the name of the group: 404!
+
+Elected the team leader and all of other characters.
+
+Each of us proposed an idea for the project.
+
+
