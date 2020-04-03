@@ -1,3 +1,17 @@
+Week 4 (April 3, 2020)
+
+* Directed the meeting and wrote the meeting report.
+* Worked on constraints dependencies and user interface.
+* Identified the economic point of view problems that we must be aware of before developing the system.
+
+Team:
+* Arlinda finalised our users' functionalities.
+* Belinda is working on performance, maintainability and system interface.
+* Saimir worked on credit card systems. (with Elton) 
+* Xhesjana prepared the report for meeting with customer regarding step 4.
+* Elton worked on credit card systems. (with Saimir) 
+
+
 Week 3 (March 26, 2020)
 
 * Directed the meeting and wrote the meeting report.
