@@ -1,3 +1,8 @@
+Week 4 (April 3, 2020)
+* I presented the full report about the business according to step 4 of the project that will be used as part of the research.
+* Voted and discussed about spiral model to be used as our software process.
+ 
+
 Week 3 (March 26, 2020)
 
 * I made a summary of the business, collected information about their staff, suppliers and menus.
