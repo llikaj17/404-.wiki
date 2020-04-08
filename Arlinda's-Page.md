@@ -1,3 +1,8 @@
+**Week 4 (April 3, 2020)**
+Finalized our user's functionalities.
+Voted and discussed about spiral model to be used as our software process.
+
+
 **Week 3 (March 26, 2020)**
 I searched for information regarding good restaurant systems, which are their success factors and how we can implement them.
 
