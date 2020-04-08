@@ -1,5 +1,10 @@
+Week 5 (April 9,2020)
+the sketches about manager
 Week 4(April 3,2020)
-Discussed about db
+* Identified the entities of our system database and suggested one database schema.
+* Researched about performance, manageability/maintainability and system interface.
+* Discussed about spiral model to be used as our software process.
+
 Week 3 (March 26, 2020)
 
 Searched, decided and wrote the characteristics of the users of the online restaurant system. (with Lisbora)
