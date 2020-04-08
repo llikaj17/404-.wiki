@@ -1,5 +1,5 @@
 Week 4 (April 3, 2020)
-* Presented the researcher that I and Sajmir made , and gives our ideas how we can make it.
+* Presented the researcher that I and Sajmir made about credit card payments, and gives our ideas how we can make it.
 * Voted and discussed about spiral model to be used as our software process.
 
 Week 3 (March 26, 2020)
