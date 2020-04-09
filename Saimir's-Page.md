@@ -1,3 +1,9 @@
+Week 4 (April 3, 2020)
+
+We worked on constraints dependencies and user interface.
+Identified the economic point of view problems that we must be aware of before developing the system.
+
+
 week 3-26.3.2020
 
 The group got familiar with Github. 
