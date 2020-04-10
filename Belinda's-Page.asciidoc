@@ -1,6 +1,9 @@
-Week 5 (April 9,2020)
+Week 5 (April 10,2020)
 ----
-the sketches about manager
+* Prepared the sketch about manager page
+* After each team member presented the sketches about each user, we had to make 
+some changes on database schema and then I prepared a document with all specifications,
+explanations in order for us to be easier whenever we want to look back at it.
 
 ----
 
