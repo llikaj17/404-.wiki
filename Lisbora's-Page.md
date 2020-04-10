@@ -1,3 +1,16 @@
+Week 5 (April 10, 2020)
+
+* Directed the meeting and wrote the meeting report.
+* Draw sketches regarding one of the users of the system- the economist taking into consideration the research made about the economic point of view of a business.
+
+Team:
+* Arlinda draw sketches about the bartender.
+* Belinda draw sketches about the manager.
+* Saimir draw sketches about the server. 
+* Xhesjana draw sketches about the owner.
+* Elton draw sketches about other employees.
+All together decided on a unified completed sketch and discussed regarding the Requirements Specification document.
+
 Week 4 (April 3, 2020)
 
 * Directed the meeting and wrote the meeting report.
