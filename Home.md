@@ -1,5 +1,11 @@
 Welcome to the 404! wiki!
 
+Week 5 (April 10, 2020)
+
+* Draw the first sketches for the system.
+* Discussed and analysed in details all the functionalities of the software.
+* Discussed and analysed in details the Requirements Specification document.
+
 Week 4 (April 3, 2020)
 
 * Completed step 4 regarding the communication with the customer.
