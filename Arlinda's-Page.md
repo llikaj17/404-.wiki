@@ -1,3 +1,9 @@
+**Week 5 (April 10, 2020)**
+I draw sketches about the bartender.
+We made some changes to our sketches and decided on a unified completed sketch and discussed regarding the Requirements Specification document.
+
+
+
 **Week 4 (April 3, 2020)**
 Finalized our user's functionalities.
 Voted and discussed about spiral model to be used as our software process.
