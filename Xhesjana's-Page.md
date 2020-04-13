@@ -1,7 +1,15 @@
+Week 5 (April 10, 2020)
+
+* I prepared the sketches for the owner position, which are presented in the sketches document.
+* I took part in the discussions about the functionalities of the software with everyone.
+* I shared my own ideas and the researches I have made previously about the Requirements in products context, usability and assumptions. 
+
+
 Week 4 (April 3, 2020)
+
 * I presented the full report about the business according to step 4 of the project that will be used as part of the research.
 * Voted and discussed about spiral model to be used as our software process.
- 
+
 
 Week 3 (March 26, 2020)
 
