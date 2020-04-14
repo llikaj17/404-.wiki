@@ -1,3 +1,7 @@
+Week 5 (April 10, 2020)
+* I draw sketches about other employees.
+* We made a discussed regarding to the Requirements Specification documents.
+
 Week 4 (April 3, 2020)
 * Presented the researcher that I and Sajmir made about credit card payments, and gives our ideas how we can make it.
 * Voted and discussed about spiral model to be used as our software process.
