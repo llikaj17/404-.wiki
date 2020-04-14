@@ -1,4 +1,9 @@
-Week 4 (April 3, 2020)
+Week 5- 10.4.2020
+
+Draw sketches about the waiters point of view.
+Discussed about the arrangement of tables.
+Discussed about the key features of the kitchen.
+Week 4- 3.4.2020
 
 We worked on constraints dependencies and user interface.
 Identified the economic point of view problems that we must be aware of before developing the system.
