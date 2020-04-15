@@ -1,3 +1,8 @@
+Week 6 (April 15, 2020)
+* Continue working on final sketches.
+* Worked on user characteristics and assumptions part of Requirement Specifications.
+
+
 Week 5 (April 10, 2020)
 * I draw sketches about other employees.
 * We made a discussed regarding to the Requirements Specification documents.
