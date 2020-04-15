@@ -1,3 +1,9 @@
+**Week 6 (April 15, 2020)**
+I worked on purpose and scope specification part of Requirement Specifications.
+Continued working on the final sketches.
+
+
+
 **Week 5 (April 10, 2020)**
 I draw sketches about the bartender.
 We made some changes to our sketches and decided on a unified completed sketch and discussed regarding the Requirements Specification document.
