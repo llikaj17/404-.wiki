@@ -1,8 +1,14 @@
+Week 6 (April 15, 2020)
+
+* We all continued the discussion and working on final sketches and I decided to make some changes on previous sketch of owner functionality.
+* We completed the first part of Requirements Specifications, where I presented my final work on Product Context. 
+
+
 Week 5 (April 10, 2020)
 
 * I prepared the sketches for the owner position, which are presented in the sketches document.
 * I took part in the discussions about the functionalities of the software with everyone.
-* I shared my own ideas and the researches I have made previously about the Requirements in products context, usability and assumptions. 
+* I shared my own ideas and the researches I have made previously about the Requirements in product context, usability and assumptions. 
 
 
 Week 4 (April 3, 2020)
