@@ -1,5 +1,9 @@
 Welcome to the 404! wiki!
 
+Week 6 (April 15, 2020)
+* Continue working on final sketches.
+* Discussed and completed the first part of Requirements Specifications.
+
 Week 5 (April 10, 2020)
 
 * Draw the first sketches for the system.
