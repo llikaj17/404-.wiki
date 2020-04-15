@@ -1,6 +1,6 @@
 Week 6 (April 15, 2020)
 * Directed the meeting and wrote the meeting report.
-* Continued working on the final sketches.
+* Continued working and finished the final sketches.
 * Completed the project description, constraints and dependencies part of Requirement Specifications.
 
 Team:
