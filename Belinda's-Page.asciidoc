@@ -1,3 +1,10 @@
+Week 6 (April 15,2020)
+----
+* Completed project overview part of Requirement Specifications after researching
+ about tourism in Durres and conducted a  future customer demand forecast
+* Made some changes in the database and wrote all the tables with the proper
+ attributes and relationships
+----
 Week 5 (April 10,2020)
 ----
 * Prepared the sketch about manager page
