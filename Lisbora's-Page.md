@@ -1,3 +1,15 @@
+Week 6 (April 15, 2020)
+* Directed the meeting and wrote the meeting report.
+* Continued working on the final sketches.
+* Completed the project description, constraints and dependencies part of Requirement Specifications.
+
+Team:
+* Arlinda worked on purpose and scope specification part of Requirement Specifications.
+* Belinda worked on project overview part of Requirement Specifications and also on database.
+* Elton worked on user characteristics and assumptions part of Requirement Specifications. (with Saimir)
+* Saimir worked on user characteristics and assumptions part of Requirement Specifications. (with Elton)
+* Xhesjana worked on product context and usability part of Requirement Specifications.
+
 Week 5 (April 10, 2020)
 
 * Directed the meeting and wrote the meeting report.
