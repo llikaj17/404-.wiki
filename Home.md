@@ -1,16 +1,16 @@
-Welcome to the 404! wiki!
+**Welcome to the 404! wiki!**
 
-Week 6 (April 15, 2020)
+**Week 6 (April 15, 2020)**
 * Continue working on final sketches.
 * Discussed and completed the first part of Requirements Specifications.
 
-Week 5 (April 10, 2020)
+**Week 5 (April 10, 2020)**
 
 * Draw the first sketches for the system.
 * Discussed and analysed in details all the functionalities of the software.
 * Discussed and analysed in details the Requirements Specification document.
 
-Week 4 (April 3, 2020)
+**Week 4 (April 3, 2020)**
 
 * Completed step 4 regarding the communication with the customer.
 * Worked on constraints, dependencies and user interface.
@@ -18,7 +18,7 @@ Week 4 (April 3, 2020)
 * Worked on the economic side of the business, taxation, tvsh and sales.
 * Decided to use spiral model as our software process.
 
-Week 3 (March 26, 2020)
+**Week 3 (March 26, 2020)**
 
 * Determined all characteristics of the users of the system.
 
@@ -26,7 +26,7 @@ Week 3 (March 26, 2020)
 
 * Finished setting up GitHub accounts and the project.
 
-Week 2 (March 19, 2020)
+**Week 2 (March 19, 2020)**
 
 * Decided for the actual idea of the project - Online Restaurant System.
 
@@ -36,7 +36,7 @@ Week 2 (March 19, 2020)
 
 * Researched on backend and frontend technologies to be used and decided for php and css/html/bootstrap.
 
-Week 1 (March 10, 2020)
+**Week 1 (March 10, 2020)**
 
 * We held our first group meeting via WhatsApp video-call.
 
