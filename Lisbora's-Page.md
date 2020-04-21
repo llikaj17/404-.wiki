@@ -1,4 +1,4 @@
-Week 6 (April 15, 2020)
+**Week 6 (April 15, 2020)**
 * Directed the meeting and wrote the meeting report.
 * Continued working and finished the final sketches.
 * Completed the project description, constraints and dependencies part of Requirement Specifications.
@@ -10,7 +10,7 @@ Team:
 * Saimir worked on user characteristics and assumptions part of Requirement Specifications. (with Elton)
 * Xhesjana worked on product context and usability part of Requirement Specifications.
 
-Week 5 (April 10, 2020)
+**Week 5 (April 10, 2020)**
 
 * Directed the meeting and wrote the meeting report.
 * Draw sketches regarding one of the users of the system- the economist taking into consideration the research made about the economic point of view of a business.
@@ -23,7 +23,7 @@ Team:
 * Elton draw sketches about other employees.
 All together decided on a unified completed sketch and discussed regarding the Requirements Specification document.
 
-Week 4 (April 3, 2020)
+**Week 4 (April 3, 2020)**
 
 * Directed the meeting and wrote the meeting report.
 * Worked on constraints dependencies and user interface.
@@ -37,7 +37,7 @@ Team:
 * Elton worked on credit card systems. (with Saimir) 
 
 
-Week 3 (March 26, 2020)
+**Week 3 (March 26, 2020)**
 
 * Directed the meeting and wrote the meeting report.
 * Searched and decided for the characteristics of the users of the system. (with Belinda)
@@ -54,7 +54,7 @@ which are their success factors and how we can implement them
 their staff, suppliers and menus.
 * Elton became part of the group at the end of week 3.
 
-Week 2 (March 19, 2020)
+**Week 2 (March 19, 2020)**
 
 * Directed the meeting and wrote the meeting report.
 * Chose an idea based on what was proposed the previous week.
@@ -65,7 +65,7 @@ Team:
 * Arlinda searched about frontend technologies and decided for css/html/javascript/bootstrap (with Lisbora)
 * Belinda, Saimir and Xhesjana searched about backend technologies and decided for php.
 
-Week 1 (March 10, 2020)
+**Week 1 (March 10, 2020)**
 
 * Directed the meeting and wrote the meeting report.
 * Had our first group meeting.
@@ -82,3 +82,4 @@ Team:
 * Belinda proposed an Accounting Software.
 * Saimir proposed a similar Quora/Reddit social software.
 * Xhesjana proposed a Meme social software and a Pharmacy Online Management System.
+
