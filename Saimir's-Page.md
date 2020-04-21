@@ -1,3 +1,12 @@
+Week 6- 15.4.2020
+
+Finalized my final scetch.
+Discussed about the Requirements Specifications.
+Me and Elton worked on functional requirements.
+
+
+
+
 Week 5- 10.4.2020
 
 Draw sketches about the waiters point of view.
