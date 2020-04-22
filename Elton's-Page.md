@@ -1,3 +1,7 @@
+Week 7 (April 22, 2020)
+* I worked on functional requirements specifications.
+* Discussed and revised every part of the Requirement Specifications.
+
 Week 6 (April 15, 2020)
 * Continue working on final sketches.
 * Worked on user characteristics and assumptions part of Requirement Specifications.
