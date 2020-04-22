@@ -1,3 +1,17 @@
+**Week 7 (April 22, 2020)**
+* Directed the meeting and wrote the meeting report.
+* Completed the user interface requirements, performance and security part of non-functional requirements for the Requirement Specification Document.
+* Discussed and revised every part of the Requirement Specifications.
+
+Team:
+* Arlinda worked on portability and domain requirements part of non-functional requirements.
+* Belinda worked on system interface requirements and data management part of non-functional requirements. 
+* Elton worked on functional requirements (with Saimir).
+* Lisbora worked on user interface requirements, performance and privacy part of non-functional requirements.
+* Saimir worked on functional requirements (with Elton).
+* Xhesjana worked on usability, Manageability/Maintainability and Standards Compliance part of non-functional requirements.
+* All together revised all of our work and discussed on use case scenarios.
+
 **Week 6 (April 15, 2020)**
 * Directed the meeting and wrote the meeting report.
 * Continued working and finished the final sketches.
