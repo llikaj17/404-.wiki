@@ -1,3 +1,9 @@
+Week 7 (April 22, 2020)
+
+* I presented to my team members the parts of nonfunctional requirements that I have worked on: Usability part, Manageability/Maintainability, and Standards Compliance. 
+* We discussed and shared ideas on every presentation of each part of requirements. 
+
+
 Week 6 (April 15, 2020)
 
 * We all continued the discussion and working on final sketches and I decided to make some changes on previous sketch of owner functionality.
