@@ -1,7 +1,7 @@
 Week 7 (April 22,2020)
 ----
 * I worked on system interface requirements and data management part of non-functional requirements.
-* Revised all 
+* Discussed and revised every part of the Requirement Specifications as a group. 
 ----
 
 
