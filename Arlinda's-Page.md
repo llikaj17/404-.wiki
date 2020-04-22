@@ -1,3 +1,11 @@
+**Week 7 (April 22, 2020)**
+I worked on portability and domain requirements part of non-functional requirements.
+All together revised all of our work and discussed on use case scenarios.
+
+
+
+
+
 **Week 6 (April 15, 2020)**
 I worked on purpose and scope specification part of Requirement Specifications.
 Continued working on the final sketches.
