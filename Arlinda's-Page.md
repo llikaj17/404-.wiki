@@ -1,30 +1,35 @@
+**Week 8 (April 29, 2020)**
+* I finished the Ethical Requirements.
+* I worked on server scenarios and presented them to the team.
+
+
 **Week 7 (April 22, 2020)**
-I worked on portability and domain requirements part of non-functional requirements.
-All together revised all of our work and discussed on use case scenarios.
+* I worked on portability and domain requirements part of non-functional requirements.
+* All together revised all of our work and discussed on use case scenarios.
 
 
 
 
 
 **Week 6 (April 15, 2020)**
-I worked on purpose and scope specification part of Requirement Specifications.
-Continued working on the final sketches.
+* I worked on purpose and scope specification part of Requirement Specifications.
+* Continued working on the final sketches.
 
 
 
 **Week 5 (April 10, 2020)**
-I draw sketches about the bartender.
-We made some changes to our sketches and decided on a unified completed sketch and discussed regarding the Requirements Specification document.
+* I draw sketches about the bartender.
+* We made some changes to our sketches and decided on a unified completed sketch and discussed regarding the Requirements Specification document.
 
 
 
 **Week 4 (April 3, 2020)**
-Finalized our user's functionalities.
-Voted and discussed about spiral model to be used as our software process.
+* Finalized our user's functionalities.
+* Voted and discussed about spiral model to be used as our software process.
 
 
 **Week 3 (March 26, 2020)**
-I searched for information regarding good restaurant systems, which are their success factors and how we can implement them.
+ I searched for information regarding good restaurant systems, which are their success factors and how we can implement them.
 
 
 **Week 2 (March 19, 2020)**
