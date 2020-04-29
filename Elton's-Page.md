@@ -1,6 +1,6 @@
 Week 8 (April 29, 2020)
 * Finished functional requirements specifications.
-* 
+* Worked on bartender and other employee scenarios with Sajmir.
 
 
 Week 7 (April 22, 2020)
