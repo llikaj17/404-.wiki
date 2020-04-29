@@ -1,5 +1,9 @@
 **Welcome to the 404! wiki!**
 
+**Week 8 (April 29, 2020)**
+*Discussed and completed all the structure of Requirements Specifications.
+*Worked and completed 2/3 of user scenarios (user scenarios and use cases).
+
 **Week 7 (April 22, 2020)**
 * Discussed and completed the second part of Requirements Specifications (functional and non functional requirements).
 * Discussed and explained use case scenarios.
