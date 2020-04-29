@@ -1,3 +1,16 @@
+**Week 8 (April 29, 2020)**
+* Directed the meeting and wrote the meeting report.
+* Finished the environmental, development and threats part of Non-functional Requirements.
+* Worked on the manager scenarios and completed them.
+* Worked on use case scenarios.
+
+Team:
+* Arlinda finished the Ethical Requirements and worked on server scenarios.
+* Belinda worked and finished owner scenarios.
+* Elton finished the functional Requirements and worked on bartender and other employee scenarios (with Saimir).
+* Saimir finished the functional Requirements and worked on bartender and other employee scenarios (with Elton).
+* Xhesjana finished Regulatory Requirements and worked on economist scenarios.
+
 **Week 7 (April 22, 2020)**
 * Directed the meeting and wrote the meeting report.
 * Completed the user interface requirements, performance and security part of non-functional requirements for the Requirement Specification Document.
