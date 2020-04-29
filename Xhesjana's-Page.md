@@ -1,3 +1,9 @@
+Week 8 (April 29, 2020)
+
+* I finished my work in Regulatory Requirements and presented to the group.
+* I also finished working on user scenario of economist and presented it to the group. 
+
+
 Week 7 (April 22, 2020)
 
 * I presented to my team members the parts of nonfunctional requirements that I have worked on: Usability part, Manageability/Maintainability, and Standards Compliance. 
