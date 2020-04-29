@@ -1,3 +1,8 @@
+Week 8 (April 29, 2020)
+* Finished functional requirements specifications.
+* 
+
+
 Week 7 (April 22, 2020)
 * I worked on functional requirements specifications.
 * Discussed and revised every part of the Requirement Specifications.
