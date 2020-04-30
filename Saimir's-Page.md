@@ -1,3 +1,17 @@
+Week 8- 29.4.2020
+
+Worked on bartender scenarios and completed them.
+Worked on other employees scenarios and completed them.
+
+
+Week 7 -22.4.2020
+
+
+Together with Elton discussed and completed the functional system requirements.
+Discussed and revised every part of the Requirement Specifications.
+
+
+
 Week 6- 15.4.2020
 
 Finalized my final scetch.
