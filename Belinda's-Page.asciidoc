@@ -1,7 +1,8 @@
 Week 9 (May 6,2020)
 ----
-*I prepared and presented user scenarios extended tables of owner to my group.
+*I prepared and presented user extended scenarios of owner to my group.
 * We as a group made an overview of all steps we have conducted until now.
+* Watched tutorials about UML diagrams
 ----
 
 Week 8 (April 29,2020)
