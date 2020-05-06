@@ -1,3 +1,9 @@
+
+Week 9 (May 6, 2020)
+* I finished case extended regarding the Bartender.
+* All together watched a 2 hour tutorial regarding UML. 
+
+
 Week 8 (April 29, 2020)
 * Finished functional requirements specifications.
 * Worked on bartender and other employee scenarios with Sajmir.
