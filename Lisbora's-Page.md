@@ -1,3 +1,16 @@
+**Week 9 (May 6, 2020)**
+* Directed the meeting and wrote the meeting report.
+* Finished use case scenarios using draw.io.
+* Finished case extended regarding the manager.
+
+Team:
+* Arlinda finished case extended regarding the server.
+* Belinda finished case extended regarding the owner.
+* Elton finished case extended regarding the bartender and general. (with Saimir)
+* Saimir finished case extended regarding the bartender and general. (with Elton)
+* Xhesjana finished case extended regarding the economist.
+* All together watched a 2 hour tutorial regarding UML.
+
 **Week 8 (April 29, 2020)**
 * Directed the meeting and wrote the meeting report.
 * Finished the environmental, development and threats part of Non-functional Requirements.
