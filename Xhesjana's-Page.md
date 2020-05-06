@@ -1,3 +1,9 @@
+Week 9 (May 6, 2020)
+
+* I finished my work in the case extended regarding the economist and presented it to the group. 
+* We watched a 2 hour tutorial regarding UML and I was assigned to work in data flow diagrams of all users. 
+
+
 Week 8 (April 29, 2020)
 
 * I finished my work in Regulatory Requirements and presented to the group.
