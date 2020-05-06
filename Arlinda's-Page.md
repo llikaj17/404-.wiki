@@ -1,3 +1,8 @@
+**Week 9 (May 6, 2020)**
+*I finished case extended regarding the server.
+*All together watched a 2 hour tutorial regarding UML
+
+
 **Week 8 (April 29, 2020)**
 * I finished the Ethical Requirements.
 * I worked on server scenarios and presented them to the team.
