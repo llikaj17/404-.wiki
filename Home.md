@@ -1,5 +1,9 @@
 **Welcome to the 404! wiki!**
 
+**Week 9 (May 6, 2020)**
+* Discussed and completed use cases and use case scenarios.
+* Watched a tutorial on UML and divided duties regarding all diagrams needed to be implemented.
+
 **Week 8 (April 29, 2020)**
 * Discussed and completed all the structure of Requirements Specifications.
 * Worked and completed 2/3 of user scenarios (user scenarios and use cases).
