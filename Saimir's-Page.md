@@ -1,3 +1,10 @@
+Week 9 - 6.5.2020)
+
+Finished case extended regarding the bartender.
+Finished case extended regarding other employees.
+
+
+
 Week 8- 29.4.2020
 
 Worked on bartender scenarios and completed them.
