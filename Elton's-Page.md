@@ -1,4 +1,11 @@
 
+
+Week 10 (May 13, 2020)
+
+* This week we organized regarding DFD, activity and state diagrams.
+* I worked in the first draft of the State Diagram , I have to finish them. 
+
+
 Week 9 (May 6, 2020)
 * I finished case extended regarding the Bartender.
 * All together watched a 2 hour tutorial regarding UML. 
