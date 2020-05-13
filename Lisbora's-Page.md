@@ -1,3 +1,16 @@
+**Week 10 (May 13, 2020)**
+* Directed two meetings and wrote the meeting report.
+* Finished working and analysing activity diagrams(FirstDraft)(with Arlinda).
+
+Team:
+* Arlinda finished working and analysing activity diagrams(FirstDraft)(with Lisbora).
+* Belinda finished working and analysing data flow diagrams(FirstDraft)(with Xhesjana).
+* Elton finished working and analysing state chart diagrams(FirstDraft)(with Saimir).
+* Saimir finished working and analysing state chart diagrams(FirstDraft)(with Elton).
+* Xhesjana finished working and analysing data flow diagrams(FirstDraft)(with Belinda).
+* All together attended two meetings with the purpose of revising and helping each other.
+
+
 **Week 9 (May 6, 2020)**
 * Directed the meeting and wrote the meeting report.
 * Finished use case scenarios using draw.io.
