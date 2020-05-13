@@ -1,5 +1,9 @@
 **Welcome to the 404! wiki!**
 
+**Week 10 (May 13, 2020)**
+* Attended two meetings regarding dfd, activity and state diagrams.
+* Worked the first draft of the dfd, activity and state diagrams and started working on sequence, collaboration and ERD diagrams.
+
 **Week 9 (May 6, 2020)**
 * Discussed and completed use cases and use case scenarios.
 * Watched a tutorial on UML and divided duties regarding all diagrams needed to be implemented.
