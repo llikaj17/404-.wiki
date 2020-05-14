@@ -1,8 +1,8 @@
 Week 10 (May 13,2020)
 ----
 * I was part of two meetings organized regarding DFD, activity and state diagrams.
-* I worked in the first draft of the DFD, made some changes based on the discussion in the lesson hour and presented it to the team.(with Xhesjana)
-* I was assigned to work on ERD diagrams for the next week.(With Xhesjana)
+* I worked in the first draft of the DFD, made some changes based on the instructions that professor gave us and presented it again to the team.(with Xhesjana)
+* I was assigned to work on ERD diagrams for the next week.
 ----
 Week 9 (May 6,2020)
 ----
