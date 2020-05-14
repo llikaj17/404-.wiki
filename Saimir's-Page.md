@@ -1,3 +1,11 @@
+Week 10- 14.5.2020
+
+We attended 2 meetings in order to discuss our work so far.
+Analyzed and worked on State Diagrams.
+
+
+
+
 Week 9 - 6.5.2020)
 
 Finished case extended regarding the bartender.
