@@ -1,3 +1,9 @@
+
+
+**Week 10 (May 13, 2020**
+* I finished working and analysing activity diagrams(FirstDraft)(with Lisbora).
+* All together attended two meetings with the purpose of revising and helping each other.
+
 **Week 9 (May 6, 2020)**
 * I finished case extended regarding the server.
 * All together watched a 2 hour tutorial regarding UML
