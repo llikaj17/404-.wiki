@@ -1,3 +1,16 @@
+**Week 11 (May 20, 2020)**
+* Directed two meetings and wrote the meeting report.
+* Worked on sequence and collaboration diagrams regarding manager and owner.
+* Revised the final document and made some necessary changes.
+
+Team:
+* Arlinda worked on sequence diagrams regarding server and bartender.
+* Belinda worked on ERD diagrams.
+* Elton worked on collaboration diagrams regarding server and bartender.
+* Saimir worked on sequence and collaboration diagrams regarding the general case.
+* Xhesjana worked on sequence and collaboration diagrams regarding economist.
+* All together revised different parts of the final document and made the necessary changes.
+
 **Week 10 (May 13, 2020)**
 * Directed two meetings and wrote the meeting report.
 * Finished working and analysing activity diagrams(FirstDraft)(with Arlinda).
