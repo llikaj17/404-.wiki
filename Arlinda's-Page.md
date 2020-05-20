@@ -1,4 +1,9 @@
 
+**Week 11 (May 20, 2020)**
+* I worked on sequence diagrams regarding server and bartender.
+* We revised different parts of the final document and made the necessary changes.
+
+
 
 **Week 10 (May 13, 2020**
 * I finished working and analysing activity diagrams(FirstDraft)(with Lisbora).
