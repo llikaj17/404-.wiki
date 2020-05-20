@@ -1,5 +1,11 @@
 **Welcome to the 404! wiki!**
 
+**Week 11 (May 20, 2020)**
+* Attended two meetings regarding state charts, DFD, ERD diagrams, sequence and collaboration diagrams.
+* Finalised DFD and State charts.
+* Worked on ERD, Sequence and Collaboration diagrams, and finished the first draft.
+* Revised the final document and made the necessary changes.
+
 **Week 10 (May 13, 2020)**
 * Attended two meetings regarding dfd, activity and state diagrams.
 * Worked the first draft of the dfd, activity and state diagrams and started working on sequence, collaboration and ERD diagrams.
