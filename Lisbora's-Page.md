@@ -9,6 +9,7 @@ Team:
 * Elton worked on collaboration diagrams regarding server and bartender.
 * Saimir worked on sequence and collaboration diagrams regarding the general case.
 * Xhesjana worked on sequence and collaboration diagrams regarding economist.
+* All together revised the duties regarding diagrams that we had the previous week.
 * All together revised different parts of the final document and made the necessary changes.
 
 **Week 10 (May 13, 2020)**
