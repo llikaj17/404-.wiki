@@ -2,6 +2,7 @@ Week 11 (May 20, 2020)
 
 * I finalized the work on DFD diagrams with Belinda.
 * I worked on the first draft of the Sequence and Collaboration diagrams of economist and presented them to the group.
+* Contributed on revising different parts of the final document and made the necessary changes.
 
 
 Week 10 (May 13, 2020)
