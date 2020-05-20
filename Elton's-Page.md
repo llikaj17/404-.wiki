@@ -1,4 +1,9 @@
 
+Week 11 (May 20, 2020)
+
+* I finalized the work on State diagrams .
+* I worked on the first draft of the Collaboration diagrams of Bartender and Server.
+
 
 Week 10 (May 13, 2020)
 
