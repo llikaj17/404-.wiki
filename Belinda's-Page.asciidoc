@@ -1,7 +1,16 @@
+Week 11(May 20, 2020)
+----
+* I finalized the work on DFD diagrams with Xhesjana amd added one more DFD level.
+* I worked on the first draft of the ERD and presented them to the group.
+* Contributed on revising different parts of the final document and made the necessary changes.
+* Attended two meetings and checked and consulted with the group for all the diagrams.
+----
+
 Week 10 (May 13,2020)
 ----
 * I was part of two meetings organized regarding DFD, activity and state diagrams.
-* I worked in the first draft of the DFD, made some changes based on the instructions that professor gave us and presented it again to the team.(with Xhesjana)
+* I worked in the first draft of the DFD, made some changes based on the instructions 
+that professor gave us and presented it again to the team.(with Xhesjana)
 * I was assigned to work on ERD diagrams for the next week.
 ----
 Week 9 (May 6,2020)
