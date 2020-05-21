@@ -1,6 +1,6 @@
 Week 11(May 20, 2020)
 ----
-* I finalized the work on DFD diagrams with Xhesjana amd added one more DFD level.
+* I finalized the work on DFD diagrams with Xhesjana and added one more DFD level.
 * I worked on the first draft of the ERD and presented them to the group.
 * Contributed on revising different parts of the final document and made the necessary changes.
 * Attended two meetings and checked and consulted with the group for all the diagrams.
