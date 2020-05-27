@@ -3,6 +3,7 @@
 **Week 12 (May 26, 2020)**
 * Attended two meetings regarding the finalisation of the midterm assignment.
 * Finalised all diagrams required for the midterm assignment.
+* Made the appropriate changes to achieve the automation of the inventory and menu.
 * Modified to a final draft the Requirement Specification Document.
 
 **Week 11 (May 20, 2020)**
