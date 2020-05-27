@@ -1,3 +1,9 @@
+Week 12 (May 27, 2020)
+
+* I contributed on finalizing the Requirement Specification Document.
+* I worked on fixing problems with the previous diagrams (DFD, Collaboration and Sequence of Economist and Owner) and finalized them.
+
+
 Week 11 (May 20, 2020)
 
 * Attended in two meetings regarding DFD, Sequence and Collaboration Diagrams.
