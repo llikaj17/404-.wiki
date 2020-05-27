@@ -1,3 +1,9 @@
+Week 12 (May 27, 2020)
+
+* I worked on fixing the problem in Stat charts.
+* I made the final draft of the Collaboration Diagrams  for Bartender , Server and  Cashout.
+
+
 
 Week 11 (May 20, 2020)
 
