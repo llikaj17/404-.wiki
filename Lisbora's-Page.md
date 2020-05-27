@@ -8,7 +8,7 @@ Team:
 * Belinda worked on fixing problems with the previous diagrams (DFD and ERD).
 * Elton worked on fixing problems with the previous diagrams (State Charts and Collaboration).
 * Saimir worked on fixing problems with the previous diagrams (State Charts and Sequence).
-* Xhesjana worked on fixing problems with the previous diagrams (DFD and ERD).
+* Xhesjana worked on fixing problems with the previous diagrams (DFD, Collaboration and Sequence).
 * Made the appropriate changes in order to turn the inventory and menu automated.
 * Contributed on the final Requirement Specification Document.
 
