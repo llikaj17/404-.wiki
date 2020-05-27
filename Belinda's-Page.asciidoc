@@ -1,3 +1,10 @@
+Week 12 (May 26, 2020)
+---
+* Attended two meetings and consulted with the group
+* Worked on fixing problems with previous diagrams (DFD and ERD).
+* Finalised the Requirement Specification Document.
+----
+
 Week 11(May 20, 2020)
 ----
 * I finalized the work on DFD diagrams with Xhesjana and added one more DFD level.
