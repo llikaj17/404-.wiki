@@ -1,3 +1,17 @@
+**Week 12 (May 26, 2020)**
+* Directed two meetings and wrote the meeting report.
+* Worked on fixing problems with previous diagrams (Sequence and Collaboration).
+* Finalised the Requirement Specification Document.
+
+Team:
+* Arlinda worked on fixing problems with the previous diagrams (Activity and Sequence).
+* Belinda worked on fixing problems with the previous diagrams (DFD and ERD).
+* Elton worked on fixing problems with the previous diagrams (State Charts and Collaboration).
+* Saimir worked on fixing problems with the previous diagrams (State Charts and Sequence).
+* Xhesjana worked on fixing problems with the previous diagrams (DFD and ERD).
+* Made the appropriate changes in order to turn the inventory and menu automated.
+* Contributed on the final Requirement Specification Document.
+
 **Week 11 (May 20, 2020)**
 * Directed two meetings and wrote the meeting report.
 * Worked on sequence and collaboration diagrams regarding manager and owner.
