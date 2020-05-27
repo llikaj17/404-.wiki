@@ -1,3 +1,9 @@
+**Week 12 (May 27, 2020)**
+* I worked on fixing problems with the previous diagrams (Activity and Sequence).
+* We all contributed on the final Requirement Specification Document.
+
+
+
 
 **Week 11 (May 20, 2020)**
 * I worked on sequence diagrams regarding server and bartender.
