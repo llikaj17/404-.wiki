@@ -1,5 +1,10 @@
 **Welcome to the 404! wiki!**
 
+**Week 12 (May 26, 2020)**
+* Attended two meetings regarding the finalisation of the midterm assignment.
+* Finalised all diagrams required for the midterm assignment.
+* Modified to a final draft the Requirement Specification Document.
+
 **Week 11 (May 20, 2020)**
 * Attended two meetings regarding state charts, DFD, ERD diagrams, sequence and collaboration diagrams.
 * Finalised DFD and State charts.
