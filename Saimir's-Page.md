@@ -1,3 +1,14 @@
+Week 11 - 27.5.2020
+
+1. Attended two meetings regarding the finalisation of the midterm assignment.
+2. Finalised all diagrams required for the midterm assignment.
+
+
+
+
+
+
+
 Week 11 - 20.5.2020
 
 1. Attended two meetings regarding state charts, DFD, ERD diagrams, sequence and collaboration diagrams.
