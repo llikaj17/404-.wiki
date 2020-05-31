@@ -1,4 +1,4 @@
-Week 12 (May 26, 2020)
+Week 12 (May 27, 2020)
 ----
 * Attended two meetings and consulted with the group
 * Worked on fixing problems with previous diagrams (DFD and ERD).
