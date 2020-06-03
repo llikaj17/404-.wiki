@@ -1,8 +1,8 @@
 Week 13 (June 3, 2020)
 
-* I discussed with group about class and object diagrams and building the database in the system.
+* I discussed with the group about class and object diagrams and building the database in the system.
 * We watched tutorials in order to create an idea about these diagrams. 
-* I finalized the Owner and Economist's collaboration and sequence diagrams. I renamed them according to the use cases extended. I added them to the final document of requirement specifications and made the final changes to the document. 
+* I finalized the Owner and Economist's collaboration and sequence diagrams. I renamed them according to the use cases extended. I added all the sequence and collaboration diagrams to the final document of requirement specifications and made the final changes to the document. 
 
 
 Week 12 (May 27, 2020)
