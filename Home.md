@@ -1,6 +1,6 @@
 **Welcome to the 404! wiki!**
 
-**Week 12 (May 27, 2020)**
+**Week 13 (June 3, 2020)**
 * Discussed for class & object diagrams and building the database in the system.
 * Didn't assign any tasks to the team due to the busy midterm week.
 
