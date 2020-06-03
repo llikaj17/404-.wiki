@@ -1,3 +1,7 @@
+**Week 13 (June 3, 2020)**
+* Discussed for class & object diagrams and building the database in the system.
+* Didn't assign any tasks to the team due to the busy midterm week.
+
 **Week 12 (May 27, 2020)**
 * Directed two meetings and wrote the meeting report.
 * Worked on fixing problems with previous diagrams (Sequence and Collaboration).
