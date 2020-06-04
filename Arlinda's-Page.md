@@ -1,3 +1,10 @@
+**Week 13 (June 3, 2020)**
+* We discussed for class & object diagrams and building the database in the system.
+* We didn't assign any tasks due to the busy midterm week.
+
+
+
+
 **Week 12 (May 27, 2020)**
 * I worked on fixing problems with the previous diagrams (Activity and Sequence).
 * We all contributed on the final Requirement Specification Document.
