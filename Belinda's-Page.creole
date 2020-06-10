@@ -7,7 +7,7 @@ Started working on the php code.
 
 Week 13 (June 3, 2020)
 
-Discussed for class & object diagrams and building the database in the system.
+Discussed for class & object diagrams, watched tutorials on youtube and build the database in the system.
 
 Week 12 (May 27, 2020)
 ----
