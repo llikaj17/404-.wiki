@@ -1,3 +1,15 @@
+
+**Week 14 (June 10, 2020)**
+* Attended two meetings with the team.
+* I worked on object diagram (with Belinda).
+* Finished building the database and worked on object diagrams (with Belinda).
+
+
+
+
+
+
+
 **Week 13 (June 3, 2020)**
 * We discussed for class & object diagrams and building the database in the system.
 * We didn't assign any tasks due to the busy midterm week.
