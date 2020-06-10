@@ -1,3 +1,14 @@
+Week 14 (June 10, 2020)
+
+Attended two meetings regarding the full completion of the project.
+Finished class and object diagrams.
+Finished building the database.
+Started working on the php code.
+
+Week 13 (June 3, 2020)
+
+Discussed for class & object diagrams and building the database in the system.
+
 Week 12 (May 27, 2020)
 ----
 * Attended two meetings and consulted with the group
