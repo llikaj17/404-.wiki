@@ -1,3 +1,8 @@
+Week 13 (June 3, 2020)
+
+* Discussed for class & object diagrams, watched tutorials on YouTube and build the database in the system.
+
+
 Week 12 (May 27, 2020)
 
 * I worked on fixing the problem in Stat charts.
