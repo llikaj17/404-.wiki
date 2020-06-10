@@ -1,5 +1,12 @@
 **Welcome to the 404! wiki!**
 
+**Week 14 (June 10, 2020)**
+* Attended two meetings regarding the full completion of the project.
+* Finished class and object diagrams.
+* Finished building the database.
+* Made appropriate changes in sequence and state charts after finishing class and object diagrams.
+* Started working on the php code.
+
 **Week 13 (June 3, 2020)**
 * Discussed for class & object diagrams and building the database in the system.
 * Didn't assign any tasks to the team due to the busy midterm week.
