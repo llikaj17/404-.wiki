@@ -2,6 +2,7 @@
 * Directed two meetings and wrote the meeting report.
 * Worked on class diagram (with Xhesjana).
 * Revised and improved the sequence diagrams and state charts (with Xhesjana).
+* Started working on the php code (with Belinda).
 
 Team:
 * Arlinda worked on object diagram (with Belinda).
