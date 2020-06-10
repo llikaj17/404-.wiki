@@ -1,7 +1,7 @@
 Week 14 (June 10, 2020)
 
 Attended two meetings regarding the full completion of the project.
-Finished class and object diagrams.
+Finished object diagrams (with Arlinda).
 Finished building the database.
 Started working on the php code.
 
