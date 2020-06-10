@@ -1,3 +1,15 @@
+** Week 14 (June 10, 2020)**
+* Directed two meetings and wrote the meeting report.
+* Worked on class diagram (with Xhesjana).
+* Revised and improved the sequence diagrams and state charts (with Xhesjana).
+
+Team:
+* Arlinda worked on object diagram (with Belinda).
+* Belinda finished building the database and worked on object diagrams (with Arlinda).
+* Elton revised all the already built diagrams (with Saimir).
+* Saimir revised all the already built diagrams (with Elton).
+* Xhesjana worked on class diagram and improving sequence diagrams & state charts (with Lisbora).
+
 **Week 13 (June 3, 2020)**
 * Discussed for class & object diagrams and building the database in the system.
 * Didn't assign any tasks to the team due to the busy midterm week.
