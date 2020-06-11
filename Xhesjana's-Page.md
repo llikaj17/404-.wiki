@@ -1,3 +1,10 @@
+Week 14 (June 10,2020)
+
+* I attended two meetings and worked about class and object diagrams. 
+* I worked on class diagram (with Lisbora). 
+* I worked on improving sequence diagrams & state charts (with Lisbora).
+
+
 Week 13 (June 3, 2020)
 
 * I discussed with the group about class and object diagrams and building the database in the system.
