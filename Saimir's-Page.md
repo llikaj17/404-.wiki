@@ -1,4 +1,4 @@
-Week 11 - 27.5.2020
+Week 12 - 27.5.2020
 
 1. Attended two meetings regarding the finalisation of the midterm assignment.
 2. Finalised all diagrams required for the midterm assignment.
