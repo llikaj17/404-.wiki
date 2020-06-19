@@ -1,3 +1,16 @@
+Week 14 - 10.6.2020
+
+Attended two meetings regarding the full completion of the project.
+Started working on the Gant chart
+
+Week 13 - 3.6.2020
+
+Discussed for class & object diagrams and building the database in the system.
+No task was given from the group leader
+
+
+
+
 Week 12 - 27.5.2020
 
 1. Attended two meetings regarding the finalisation of the midterm assignment.
