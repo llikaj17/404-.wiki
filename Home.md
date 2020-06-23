@@ -1,6 +1,6 @@
 **Welcome to the 404! wiki!**
 
-**Week 16 (June 21,2020)
+**Week 16 (June 21, 2020)
 * Finished Project Management session (AON, Gantt chart, work division table).
 * Finished Conclusion and Future Improvement part.
 * Finished displaying the installation process associated with screenshots. 
