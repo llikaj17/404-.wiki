@@ -1,3 +1,10 @@
+**Week 16 (June 21, 2020)**
+* I finished the Work Division table and the Critical Path (using AON) on the project management session (With Elton).
+* I worked on writing the Conclusion and Future Improvements (with Xhesjana).
+
+
+
+
 
 **Week 14 (June 10, 2020)**
 * Attended two meetings with the team.
