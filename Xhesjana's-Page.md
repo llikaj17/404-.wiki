@@ -1,3 +1,17 @@
+Week 16 (June 21, 2020)
+
+* I finalized the work on Component and Deployment Diagram.
+* I worked on writing the Conclusion and Future Improvements (with Arlinda).
+* I worked on improving the Requirement Specifications by adding the new work.
+* Also, I improved my Personal Submission document in the final version.
+
+
+Week 15 (June 14,2020)
+
+* I worked on Component Diagram.
+* I worked on Deployment Diagram.
+
+
 Week 14 (June 10,2020)
 
 * I attended two meetings and worked about class and object diagrams. 
