@@ -5,7 +5,7 @@
 * Finished Conclusion and Future Improvement part.
 * Finished displaying the installation process associated with screenshots. 
 * Made appropriate changes in Requirement Specifications document by adding the new parts of work.
-* Still working on php code.
+* Still working on php code and finalised a draft for the project submission.
 
 **Week 15 (June 14, 2020)**
 * Finished component and deployment diagrams.
