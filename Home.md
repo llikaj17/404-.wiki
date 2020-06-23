@@ -1,13 +1,13 @@
 **Welcome to the 404! wiki!**
 
-**Week 16 (June 21, 2020)
+**Week 16 (June 21, 2020)**
 * Finished Project Management session (AON, Gantt chart, work division table).
 * Finished Conclusion and Future Improvement part.
 * Finished displaying the installation process associated with screenshots. 
 * Made appropriate changes in Requirement Specifications document by adding the new parts of work.
 * Still working on php code.
 
-**Week 15 (June 14, 2020)
+**Week 15 (June 14, 2020)**
 * Finished component and deployment diagrams.
 * Worked on work division table.
 * Worked on the php code (continuing).
